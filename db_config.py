@@ -1,0 +1,5 @@
+DB_SERVER="localhost"
+DB_NAME="BangGoodDB"
+DB_USER="sa"
+DB_PASSWORD="mysqlpass1"
+DB_TABLE_NAME="product_listings"
