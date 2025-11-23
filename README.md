@@ -8,7 +8,7 @@ transforms the data, stores it in a SQL database, and visualizes
 insights using an interactive dashboard.
 
 🚀 **Live Streamlit Dashboard:**\
-👉 **https://banggood-pipeline-mkbbxuq7zzrh42rkydntpc.streamlit.app/**
+👉 **https://mustafabanggoodpipeline-nmgdgeywdddar66nkyw882.streamlit.app/**
 
 ------------------------------------------------------------------------
 
@@ -104,4 +104,4 @@ Built using **Streamlit**, includes: - Total product count\
 ## 🌐 Live Demo
 
 👉 **Streamlit App:**
-https://banggood-pipeline-mkbbxuq7zzrh42rkydntpc.streamlit.app/
+https://mustafabanggoodpipeline-nmgdgeywdddar66nkyw882.streamlit.app/
